@@ -25,3 +25,7 @@ Proyek ini dikembangkan untuk memenuhi tugas Ujian Tengah Semester (UTS) mata ku
 Program ini dibuat oleh M. Abiel Adiguna Putra 2422011
 Mahasiswa Institut Teknologi Batam
 UTS Pemrograman Web
+
+## 🎨 Desain UI/UX
+Anda dapat melihat prototipe desain SeaGuard melalui tautan berikut:
+[Lihat Desain SeaGuard di Figma](https://www.figma.com/design/x371SgcPRqugdxQj13WtHo/UI-UX?node-id=0-1&t=OSEc51hItWmq7m38-1)
