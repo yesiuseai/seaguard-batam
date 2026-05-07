@@ -21,3 +21,7 @@ Proyek ini dikembangkan untuk memenuhi tugas Ujian Tengah Semester (UTS) mata ku
 3. Jalankan perintah `composer install` (jika vendor belum tersedia).
 4. Jalankan perintah `php artisan serve`.
 5. Akses `http://127.0.0.1:8000` di peramban Anda.
+
+Program ini dibuat oleh M. Abiel Adiguna Putra 2422011
+Mahasiswa Institut Teknologi Batam
+UTS Pemrograman Web
